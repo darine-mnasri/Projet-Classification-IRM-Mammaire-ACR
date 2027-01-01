@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Données médicales : ne pas publier
+dataset/
+dataset2/
+dataset2.zip
+*.dcm
+*.dicom
+
+# Résultats et modèles intermédiaires
+resultats_v3/*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
